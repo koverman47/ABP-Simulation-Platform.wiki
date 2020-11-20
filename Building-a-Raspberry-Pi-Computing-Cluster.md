@@ -9,9 +9,13 @@
 * [Raspberry Pi 4B x 8](https://www.amazon.com/gp/product/B07TC2BK1X/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 * [Ethernet Cable x 8](https://www.amazon.com/gp/product/B003EE30JM/ref=ppx_yo_dt_b_asin_title_o05_s01?ie=UTF8&psc=1)
 * [Multi-Port USB PSU x 2](https://www.amazon.com/gp/product/B0773K737F/ref=ppx_od_dt_b_asin_title_s00?ie=UTF8&psc=1)
+* [64 GB USB Drive x 1](https://www.amazon.com/Samsung-BAR-Plus-64GB-Champagne/dp/B07BPHN7LV/ref=sr_1_4?crid=TVXEZ1H0XAFN&dchild=1&keywords=64gb+usb+drive&qid=1605907710&sprefix=64+gb+usb%2Caps%2C227&sr=8-4)
 
 Approximate Cost: $800
 
+Additional Software:
+* [Balena Etcher](https://www.balena.io/etcher/)
+* [Raspi OS Lite](https://www.raspberrypi.org/software/operating-systems/)
 
-# Setting Up an RPi Cluster
+Thanks to [Garret Mills](https://medium.com/@glmdev) setting up a computing cluster can be very easy once you have all the hardware and software parts. Follow this tutorial here: [Building a Raspberry Pi Cluster](https://medium.com/@glmdev/building-a-raspberry-pi-cluster-784f0df9afbd). You can skip step 0, and end after step 5.1, unless [SLURM](https://slurm.schedmd.com/documentation.html) is wanted for your cluster in which case you can complete the entire tutorial.
 

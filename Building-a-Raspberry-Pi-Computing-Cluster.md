@@ -13,9 +13,13 @@
 
 Approximate Cost: $800
 
-Additional Software:
+# Additional Software:
 * [Balena Etcher](https://www.balena.io/etcher/)
 * [Raspi OS Lite](https://www.raspberrypi.org/software/operating-systems/)
 
+# Setting Up the Cluster
 Thanks to [Garret Mills](https://medium.com/@glmdev) setting up a computing cluster can be very easy once you have all the hardware and software parts. Follow this tutorial here: [Building a Raspberry Pi Cluster](https://medium.com/@glmdev/building-a-raspberry-pi-cluster-784f0df9afbd). You can skip step 0, and end after step 5.1, unless [SLURM](https://slurm.schedmd.com/documentation.html) is wanted for your cluster in which case you can complete the entire tutorial.
 
+# Installing ROS Melodic on a Raspberry Pi
+* Instructions for installing on RPi Debian Buster [here](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi)
+* Instructions for installing on RPi Stretch Lite [here](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)

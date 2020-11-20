@@ -1,6 +1,6 @@
 # Introduction
 
-![RPi Cluster](https://github.com/koverman47/ABP-Simulation-Platform/blob/main/images/rpi_cluster.jpg?raw=true)
+<img src="https://github.com/koverman47/ABP-Simulation-Platform/blob/main/images/rpi_cluster.jpg?raw=true" width="192" height="256">
 
 
 # Parts Needed

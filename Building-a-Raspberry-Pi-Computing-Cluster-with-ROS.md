@@ -23,3 +23,7 @@ Thanks to [Garret Mills](https://medium.com/@glmdev) setting up a computing clus
 # Installing ROS Melodic on a Raspberry Pi
 * Instructions for installing on RPi Debian Buster [here](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi)
 * Instructions for installing on RPi Stretch Lite [here](https://www.intorobotics.com/how-to-install-ros-kinetic-on-raspberry-pi-3-running-raspbian-stretch-lite/)
+
+# Configuring ROS for Multiple Machines
+* Network Setup [here](http://wiki.ros.org/ROS/NetworkSetup)
+* MultipleMachines Tutorial [here](http://wiki.ros.org/ROS/Tutorials/MultipleMachines)

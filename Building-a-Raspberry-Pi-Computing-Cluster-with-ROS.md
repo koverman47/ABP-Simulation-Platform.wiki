@@ -1,5 +1,8 @@
 # Introduction
 
+![RPi Cluster](https://github.com/koverman47/ABP-Simulation-Platform/blob/main/images/rpi_cluster.jpg?raw=true)
+
+
 # Parts Needed
 * [Cluster Casing x 1](https://www.amazon.com/gp/product/B0844YSJWB/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
 * [64 GB SD Card x 1](https://www.amazon.com/gp/product/B08FX3BDBX/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
